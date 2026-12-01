@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Privacy Policy | Personal Cloud Node Backup</title>
+    <link rel="stylesheet" href="/assets/site.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to main content</a>
+    <header class="site-header">
+      <div class="wrap">
+        <a class="brand" href="/">Personal Automation Utilities</a>
+      </div>
+    </header>
+    <main id="main" class="wrap">
+      <article class="content">
+        <nav class="breadcrumbs" aria-label="Breadcrumb">
+          <a href="/">Home</a> / <a href="./">Personal Cloud Node Backup</a> /
+          Privacy
+        </nav>
+        <p class="eyebrow">Last updated: 1 December 2026</p>
+        <h1>Privacy Policy</h1>
+        <p class="lede">
+          This policy explains the privacy boundaries of the owner-operated
+          Personal Cloud Node Backup pilot and its informational website.
+        </p>
+        <h2>Google authorization</h2>
+        <p>
+          The utility uses Google's <code>drive.file</code> scope through
+          rclone. This limits access to files created by the app or explicitly
+          authorized for it, rather than all unrelated Drive content. A
+          dedicated OAuth client is planned. Authorization occurs through the
+          owner's tools, not this website, and the owner controls the account
+          and credentials.
+        </p>
+        <h2>Google data used</h2>
+        <p>
+          The utility uses encrypted Restic repository objects and app-created
+          Drive metadata. Pilot operations include uploading, listing,
+          verifying, and restoring those objects. Future operation may include
+          retention and deletion. It is not designed to read unrelated Google
+          account or Drive data.
+        </p>
+        <h2>Encryption and credentials</h2>
+        <p>
+          Restic encrypts backup content and repository metadata before they
+          are stored in Google Drive. Backup credentials, Restic repository
+          credentials, and OAuth credentials remain under the owner's control
+          and are not intentionally included in backup objects or collected by
+          this website. Encryption reduces exposure at the storage provider but
+          does not guarantee successful backup or recovery.
+        </p>
+        <h2>Website data practices</h2>
+        <p>
+          This static informational website has no custom cookies, account
+          login, forms, analytics, advertising, scripts, or trackers. It does
+          not collect OAuth tokens or operate the backup. GitHub may process
+          hosting data and Google may process authorization and storage data
+          under their respective policies. Google Drive is a third-party
+          storage provider, and GitHub is a third-party website host.
+        </p>
+        <h2>Access and revocation</h2>
+        <p>
+          There are no public-user accounts. The owner can revoke the utility's
+          OAuth access in Google Account security settings and retains control
+          of the relevant credentials. Revocation prevents future authorized
+          access but does not by itself delete encrypted repository objects
+          already stored in Drive.
+        </p>
+        <h2>Contact and updates</h2>
+        <p>
+          Questions may be raised through the owner's
+          <a href="https://github.com/2HarshaRaj">public GitHub profile</a>.
+          This policy may change as the pilot changes; the updated date
+          identifies the current version. No Google approval, security,
+          availability, or recovery assurance is made.
+        </p>
+        <nav class="page-links" aria-label="Personal Cloud Node Backup pages">
+          <a href="./">Utility homepage</a><a href="terms.html">Terms</a
+          ><a href="/">All utilities</a>
+        </nav>
+      </article>
+    </main>
+    <footer>
+      <div class="wrap">
+        <p>Personal Cloud Node Backup is a private, non-commercial pilot.</p>
+      </div>
+    </footer>
+  </body>
+</html>
