@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Personal Cloud Node Backup | Personal Automation Utilities</title>
+    <link rel="stylesheet" href="/assets/site.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to main content</a>
+    <header class="site-header">
+      <div class="wrap">
+        <a class="brand" href="/">Personal Automation Utilities</a>
+      </div>
+    </header>
+    <main id="main" class="wrap">
+      <article class="content">
+        <nav class="breadcrumbs" aria-label="Breadcrumb">
+          <a href="/">Home</a> / Personal Cloud Node Backup
+        </nav>
+        <p class="eyebrow">Owner-operated pilot</p>
+        <h1>Personal Cloud Node Backup</h1>
+        <p class="lede">
+          A personal, non-commercial utility for encrypted Restic backups from
+          the owner's cloud node to the owner's Google Drive using rclone.
+        </p>
+        <div class="notice">
+          <strong>Pilot status:</strong> manual backup and restore have been
+          demonstrated. Scheduled backups and an independently tested recovery
+          process are not yet implemented.
+        </div>
+        <h2>How it works</h2>
+        <ol>
+          <li>Restic encrypts backup content and repository metadata.</li>
+          <li>
+            rclone connects the encrypted repository objects to the owner's
+            Google Drive using Google's <code>drive.file</code> OAuth scope.
+          </li>
+          <li>
+            Pilot operations include upload, list, verify, and restore.
+            Retention and deletion operations may be added later.
+          </li>
+        </ol>
+        <p>
+          A dedicated OAuth client is planned. Authorization and credentials
+          belong to the owner and are handled outside this informational
+          website.
+        </p>
+        <h2>Limited, personal use</h2>
+        <p>
+          This is an owner-only experiment, not a public backup service. There
+          is no public signup, user login, download, hosted automation, or
+          guarantee of availability or data recovery. This page does not claim
+          Google approval or verified branding.
+        </p>
+        <p>
+          Google Personal mode may make branding verification unnecessary for
+          an owner-only account. This website is useful public information; it
+          is not a guarantee or prerequisite of OAuth publishing.
+        </p>
+        <nav class="page-links" aria-label="Personal Cloud Node Backup pages">
+          <a href="privacy.html">Privacy Policy</a><a href="terms.html">Terms</a
+          ><a href="/">All utilities</a>
+        </nav>
+      </article>
+    </main>
+    <footer>
+      <div class="wrap">
+        <p>Informational pages for a privately operated personal utility.</p>
+      </div>
+    </footer>
+  </body>
+</html>
